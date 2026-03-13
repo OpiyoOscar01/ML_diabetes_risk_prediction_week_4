@@ -1,0 +1,215 @@
+{
+  "source_file": "diabetes_data_upload.csv",
+  "ingestion_timestamp": "2026-03-13 05:45:15.138959",
+  "data_version": {
+    "version_id": "v_20260313_054515",
+    "timestamp": "2026-03-13 05:45:15.077684",
+    "data_shape": [
+      520,
+      17
+    ],
+    "columns": [
+      "Age",
+      "Gender",
+      "Polyuria",
+      "Polydipsia",
+      "sudden weight loss",
+      "weakness",
+      "Polyphagia",
+      "Genital thrush",
+      "visual blurring",
+      "Itching",
+      "Irritability",
+      "delayed healing",
+      "partial paresis",
+      "muscle stiffness",
+      "Alopecia",
+      "Obesity",
+      "class"
+    ]
+  },
+  "validation_results": {
+    "has_data": true,
+    "column_count": 17,
+    "row_count": 520,
+    "columns": [
+      "Age",
+      "Gender",
+      "Polyuria",
+      "Polydipsia",
+      "sudden weight loss",
+      "weakness",
+      "Polyphagia",
+      "Genital thrush",
+      "visual blurring",
+      "Itching",
+      "Irritability",
+      "delayed healing",
+      "partial paresis",
+      "muscle stiffness",
+      "Alopecia",
+      "Obesity",
+      "class"
+    ],
+    "data_types": {
+      "Age": "int64",
+      "Gender": "str",
+      "Polyuria": "str",
+      "Polydipsia": "str",
+      "sudden weight loss": "str",
+      "weakness": "str",
+      "Polyphagia": "str",
+      "Genital thrush": "str",
+      "visual blurring": "str",
+      "Itching": "str",
+      "Irritability": "str",
+      "delayed healing": "str",
+      "partial paresis": "str",
+      "muscle stiffness": "str",
+      "Alopecia": "str",
+      "Obesity": "str",
+      "class": "str"
+    },
+    "missing_values": {
+      "Age": 0,
+      "Gender": 0,
+      "Polyuria": 0,
+      "Polydipsia": 0,
+      "sudden weight loss": 0,
+      "weakness": 0,
+      "Polyphagia": 0,
+      "Genital thrush": 0,
+      "visual blurring": 0,
+      "Itching": 0,
+      "Irritability": 0,
+      "delayed healing": 0,
+      "partial paresis": 0,
+      "muscle stiffness": 0,
+      "Alopecia": 0,
+      "Obesity": 0,
+      "class": 0
+    },
+    "target_column_present": true
+  },
+  "data_sample": {
+    "Age": {
+      "0": 40,
+      "1": 58,
+      "2": 41,
+      "3": 45,
+      "4": 60
+    },
+    "Gender": {
+      "0": "Male",
+      "1": "Male",
+      "2": "Male",
+      "3": "Male",
+      "4": "Male"
+    },
+    "Polyuria": {
+      "0": "No",
+      "1": "No",
+      "2": "Yes",
+      "3": "No",
+      "4": "Yes"
+    },
+    "Polydipsia": {
+      "0": "Yes",
+      "1": "No",
+      "2": "No",
+      "3": "No",
+      "4": "Yes"
+    },
+    "sudden weight loss": {
+      "0": "No",
+      "1": "No",
+      "2": "No",
+      "3": "Yes",
+      "4": "Yes"
+    },
+    "weakness": {
+      "0": "Yes",
+      "1": "Yes",
+      "2": "Yes",
+      "3": "Yes",
+      "4": "Yes"
+    },
+    "Polyphagia": {
+      "0": "No",
+      "1": "No",
+      "2": "Yes",
+      "3": "Yes",
+      "4": "Yes"
+    },
+    "Genital thrush": {
+      "0": "No",
+      "1": "No",
+      "2": "No",
+      "3": "Yes",
+      "4": "No"
+    },
+    "visual blurring": {
+      "0": "No",
+      "1": "Yes",
+      "2": "No",
+      "3": "No",
+      "4": "Yes"
+    },
+    "Itching": {
+      "0": "Yes",
+      "1": "No",
+      "2": "Yes",
+      "3": "Yes",
+      "4": "Yes"
+    },
+    "Irritability": {
+      "0": "No",
+      "1": "No",
+      "2": "No",
+      "3": "No",
+      "4": "Yes"
+    },
+    "delayed healing": {
+      "0": "Yes",
+      "1": "No",
+      "2": "Yes",
+      "3": "Yes",
+      "4": "Yes"
+    },
+    "partial paresis": {
+      "0": "No",
+      "1": "Yes",
+      "2": "No",
+      "3": "No",
+      "4": "Yes"
+    },
+    "muscle stiffness": {
+      "0": "Yes",
+      "1": "No",
+      "2": "Yes",
+      "3": "No",
+      "4": "Yes"
+    },
+    "Alopecia": {
+      "0": "Yes",
+      "1": "Yes",
+      "2": "Yes",
+      "3": "No",
+      "4": "Yes"
+    },
+    "Obesity": {
+      "0": "Yes",
+      "1": "No",
+      "2": "No",
+      "3": "No",
+      "4": "Yes"
+    },
+    "class": {
+      "0": "Positive",
+      "1": "Positive",
+      "2": "Positive",
+      "3": "Positive",
+      "4": "Positive"
+    }
+  }
+}

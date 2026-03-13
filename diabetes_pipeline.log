@@ -1,0 +1,28 @@
+2026-03-13 05:42:58,336 - INFO - File found: diabetes_data_upload.csv
+2026-03-13 05:42:58,338 - INFO - File metadata: {'file_size_mb': 0.03307533264160156, 'last_modified': datetime.datetime(2026, 3, 6, 16, 26, 9, 975801), 'file_name': 'diabetes_data_upload.csv'}
+2026-03-13 05:42:58,341 - INFO - File hash: 2554cdb70c11374b4c317421cb4642f6
+2026-03-13 05:45:15,073 - INFO - Data loaded successfully. Shape: (520, 17)
+2026-03-13 05:45:15,090 - INFO - Data validation results: {'has_data': True, 'column_count': 17, 'row_count': 520, 'columns': ['Age', 'Gender', 'Polyuria', 'Polydipsia', 'sudden weight loss', 'weakness', 'Polyphagia', 'Genital thrush', 'visual blurring', 'Itching', 'Irritability', 'delayed healing', 'partial paresis', 'muscle stiffness', 'Alopecia', 'Obesity', 'class'], 'data_types': {'Age': dtype('int64'), 'Gender': <StringDtype(storage='python', na_value=nan)>, 'Polyuria': <StringDtype(storage='python', na_value=nan)>, 'Polydipsia': <StringDtype(storage='python', na_value=nan)>, 'sudden weight loss': <StringDtype(storage='python', na_value=nan)>, 'weakness': <StringDtype(storage='python', na_value=nan)>, 'Polyphagia': <StringDtype(storage='python', na_value=nan)>, 'Genital thrush': <StringDtype(storage='python', na_value=nan)>, 'visual blurring': <StringDtype(storage='python', na_value=nan)>, 'Itching': <StringDtype(storage='python', na_value=nan)>, 'Irritability': <StringDtype(storage='python', na_value=nan)>, 'delayed healing': <StringDtype(storage='python', na_value=nan)>, 'partial paresis': <StringDtype(storage='python', na_value=nan)>, 'muscle stiffness': <StringDtype(storage='python', na_value=nan)>, 'Alopecia': <StringDtype(storage='python', na_value=nan)>, 'Obesity': <StringDtype(storage='python', na_value=nan)>, 'class': <StringDtype(storage='python', na_value=nan)>}, 'missing_values': {'Age': 0, 'Gender': 0, 'Polyuria': 0, 'Polydipsia': 0, 'sudden weight loss': 0, 'weakness': 0, 'Polyphagia': 0, 'Genital thrush': 0, 'visual blurring': 0, 'Itching': 0, 'Irritability': 0, 'delayed healing': 0, 'partial paresis': 0, 'muscle stiffness': 0, 'Alopecia': 0, 'Obesity': 0, 'class': 0}, 'target_column_present': True}
+2026-03-13 05:45:15,143 - INFO - Data validation results: {'has_data': True, 'column_count': 17, 'row_count': 520, 'columns': ['Age', 'Gender', 'Polyuria', 'Polydipsia', 'sudden weight loss', 'weakness', 'Polyphagia', 'Genital thrush', 'visual blurring', 'Itching', 'Irritability', 'delayed healing', 'partial paresis', 'muscle stiffness', 'Alopecia', 'Obesity', 'class'], 'data_types': {'Age': dtype('int64'), 'Gender': <StringDtype(storage='python', na_value=nan)>, 'Polyuria': <StringDtype(storage='python', na_value=nan)>, 'Polydipsia': <StringDtype(storage='python', na_value=nan)>, 'sudden weight loss': <StringDtype(storage='python', na_value=nan)>, 'weakness': <StringDtype(storage='python', na_value=nan)>, 'Polyphagia': <StringDtype(storage='python', na_value=nan)>, 'Genital thrush': <StringDtype(storage='python', na_value=nan)>, 'visual blurring': <StringDtype(storage='python', na_value=nan)>, 'Itching': <StringDtype(storage='python', na_value=nan)>, 'Irritability': <StringDtype(storage='python', na_value=nan)>, 'delayed healing': <StringDtype(storage='python', na_value=nan)>, 'partial paresis': <StringDtype(storage='python', na_value=nan)>, 'muscle stiffness': <StringDtype(storage='python', na_value=nan)>, 'Alopecia': <StringDtype(storage='python', na_value=nan)>, 'Obesity': <StringDtype(storage='python', na_value=nan)>, 'class': <StringDtype(storage='python', na_value=nan)>}, 'missing_values': {'Age': 0, 'Gender': 0, 'Polyuria': 0, 'Polydipsia': 0, 'sudden weight loss': 0, 'weakness': 0, 'Polyphagia': 0, 'Genital thrush': 0, 'visual blurring': 0, 'Itching': 0, 'Irritability': 0, 'delayed healing': 0, 'partial paresis': 0, 'muscle stiffness': 0, 'Alopecia': 0, 'Obesity': 0, 'class': 0}, 'target_column_present': True}
+2026-03-13 05:45:15,154 - INFO - Ingestion metadata saved
+2026-03-13 06:04:52,414 - INFO - Starting preprocessing pipeline
+2026-03-13 06:04:52,507 - INFO - Removed 269 duplicate rows
+2026-03-13 06:04:52,526 - INFO - Converted Age to integer type
+2026-03-13 06:04:52,571 - INFO - Converted Gender to categorical
+2026-03-13 06:04:52,606 - INFO - Converted 14 symptom columns to categorical
+2026-03-13 06:04:52,657 - INFO - Standardized Yes/No values in Polyuria
+2026-03-13 06:04:52,666 - INFO - Standardized Yes/No values in Polydipsia
+2026-03-13 06:04:52,673 - INFO - Standardized Yes/No values in sudden weight loss
+2026-03-13 06:04:52,677 - INFO - Standardized Yes/No values in weakness
+2026-03-13 06:04:52,689 - INFO - Standardized Yes/No values in Polyphagia
+2026-03-13 06:04:52,693 - INFO - Standardized Yes/No values in Genital thrush
+2026-03-13 06:04:52,707 - INFO - Standardized Yes/No values in visual blurring
+2026-03-13 06:04:52,721 - INFO - Standardized Yes/No values in Itching
+2026-03-13 06:04:52,730 - INFO - Standardized Yes/No values in Irritability
+2026-03-13 06:04:52,746 - INFO - Standardized Yes/No values in delayed healing
+2026-03-13 06:04:52,757 - INFO - Standardized Yes/No values in partial paresis
+2026-03-13 06:04:52,769 - INFO - Standardized Yes/No values in muscle stiffness
+2026-03-13 06:04:52,779 - INFO - Standardized Yes/No values in Alopecia
+2026-03-13 06:04:52,829 - INFO - Standardized Yes/No values in Obesity
+2026-03-13 06:04:52,889 - INFO - No missing values found in dataset
+2026-03-13 06:04:52,973 - ERROR - Error in preprocessing: Invalid value '86.5' for dtype 'Int64'

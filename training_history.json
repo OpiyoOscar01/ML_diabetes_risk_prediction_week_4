@@ -1,0 +1,25 @@
+{
+  "Random Forest": {
+    "best_params": {
+      "classifier__max_depth": "None",
+      "classifier__max_features": "sqrt",
+      "classifier__min_samples_leaf": "1",
+      "classifier__min_samples_split": "2",
+      "classifier__n_estimators": "100"
+    },
+    "best_score": 0.8651625670511119,
+    "training_time": 293.33493399620056
+  },
+  "XGBoost": {
+    "best_params": {
+      "classifier__colsample_bytree": "1.0",
+      "classifier__gamma": "0",
+      "classifier__learning_rate": "0.3",
+      "classifier__max_depth": "5",
+      "classifier__n_estimators": "50",
+      "classifier__subsample": "1.0"
+    },
+    "best_score": 0.9235618657135685,
+    "training_time": 209.04107403755188
+  }
+}
